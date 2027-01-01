@@ -1,4 +1,4 @@
 # Handover
 
-Last done: nothing yet.
-Next: part 1
+Last done: part 1.
+Next: part 2
